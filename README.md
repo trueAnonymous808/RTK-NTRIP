@@ -206,3 +206,11 @@ relying on this setup.
 This is a community workaround, not an officially documented feature of either the
 PUSR G771 or any GNSS receiver/terminal. Test thoroughly before relying on it in
 the field.
+
+---
+
+## License
+
+The guide (this README and the HTML page) is licensed under the [Apache License 2.0](LICENSE).
+
+The license does **not** cover `USR-CAT1 V1.1.4.rar`, the configuration utility of the modem's manufacturer (PUSR), nor the manufacturer's program shown in the screenshots. These belong to their owner and keep their own terms.

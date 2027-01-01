@@ -1,5 +1,7 @@
 # PUSR G771 as an NTRIP Client for RTK Corrections
 
+**English** · [Magyar](README.hu.md) · [Русский](README.ru.md)
+
 Configuration notes for using a **PUSR G771 / G771-E** serial-to-cellular modem as an
 NTRIP client, forwarding RTCM correction data to a serial-connected GNSS receiver
 (tested against a CLAAS RTK monitor and the free [Centipede RTK](https://centipede.fr/)
